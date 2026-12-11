@@ -1,0 +1,6 @@
+segment,customers,age,annual_income_k,spending_score,purchase_frequency,avg_order_value,days_since_last_purchase,share_%
+Trend-Driven Spenders,119,25.4,55.7,78.1,32.6,1803.6,13.4,23.8
+Steady Mainstream,118,41.4,60.9,49.4,16.1,1641.3,35.5,23.6
+Budget Shoppers,104,34.2,35.7,24.2,7.8,681.4,69.8,20.8
+Premium Loyalists,90,38.9,110.6,79.5,30.2,5281.5,14.6,18.0
+Cautious High Earners,69,44.7,101.6,22.2,6.1,2579.6,81.6,13.8
